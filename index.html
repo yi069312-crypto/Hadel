@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد & هديل ❤️</title>
+    <style>
+        :root {
+            --pink: #ffafcc;
+            --dark-pink: #ff5c8a;
+            --soft-purple: #b392ac;
+            --bg: #120107;
+        }
+
+        body {
+            background: linear-gradient(to bottom, var(--bg), #2d0a1a);
+            color: white; font-family: 'Cairo', sans-serif;
+            margin: 0; text-align: center; overflow-x: hidden;
+        }
+
+        .falling-elements {
+            position: fixed; top: -50px; pointer-events: none; z-index: 999;
+            animation: fall linear forwards;
+        }
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+        }
+
+        #lock-screen {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--bg); display: flex; justify-content: center; align-items: center; z-index: 10000;
+        }
+        .lock-box {
+            background: rgba(255, 175, 204, 0.1); padding: 40px; border-radius: 30px;
+            border: 2px solid var(--pink); backdrop-filter: blur(10px); width: 85%; max-width: 350px;
+        }
+        input {
+            background: white; border: none; padding: 15px; color: #333;
+            border-radius: 50px; text-align: center; font-size: 1.1rem; margin: 20px 0; width: 90%; outline: none;
+        }
+        .login-btn {
+            background: var(--dark-pink); color: white; border: none; padding: 12px 40px;
+            border-radius: 50px; font-weight: bold; cursor: pointer; box-shadow: 0 5px 15px var(--dark-pink);
+        }
+
+        .container { max-width: 500px; margin: 0 auto; padding: 20px; }
+        
+        h1 { color: var(--pink); margin-top: 40px; text-shadow: 0 0 10px var(--pink); }
+
+        .image-card {
+            margin: 40px 0; opacity: 0; transform: translateY(30px); transition: 1s ease;
+        }
+        .image-card.visible { opacity: 1; transform: translateY(0); }
+
+        .photo-frame {
+            border-radius: 20px; overflow: hidden; border: 3px solid var(--pink);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5); margin-bottom: 15px;
+        }
+        .photo-frame img { width: 100%; display: block; }
+
+        .image-caption {
+            background: rgba(255, 255, 255, 0.05); padding: 15px; border-radius: 15px;
+            border-right: 4px solid var(--dark-pink); font-size: 1.1rem; color: #ffe5ec;
+            text-align: right; line-height: 1.6;
+        }
+
+        video {
+            width: 100%; border-radius: 20px; border: 3px solid var(--pink);
+            margin: 40px 0; box-shadow: 0 0 20px var(--pink);
+        }
+
+        .final-message {
+            background: rgba(255, 175, 204, 0.1); padding: 30px; border-radius: 25px;
+            border: 1px solid var(--pink); margin: 60px 10px; line-height: 2;
+            text-align: right; font-size: 1.2rem; color: #fff; white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body onload="initDecorations()">
+
+    <audio id="main-audio" src="https://files.catbox.moe/42mdva.mp3" loop></audio>
+
+    <div id="lock-screen">
+        <div class="lock-box">
+            <h2 style="color: var(--pink);">أحمد & هديل ❤️</h2>
+            <p>ادخلي الرمز الخاص بنا</p>
+            <input type="password" id="passInput" placeholder="اكتبي الباسورد هنا...">
+            <br>
+            <button class="login-btn" onclick="checkPass()">ادخلي يا عمري ❤️</button>
+        </div>
+    </div>
+
+    <div id="main-content" style="display:none;">
+        <div class="container">
+            <h1>إلى أغلى إنسانة في حياتي ❤️</h1>
+
+            <div class="image-card">
+                <div class="photo-frame"><img src="https://files.catbox.moe/7sa7sk.jpg"></div>
+                <div class="image-caption">كل لحظة معك هي عيد لقلبي 💞🫂</div>
+            </div>
+
+            <div class="image-card">
+                <div class="photo-frame"><img src="https://files.catbox.moe/wn8pyx.jpg"></div>
+                <div class="image-caption">بحبك يا بنت ألبي ♥️💋</div>
+            </div>
+
+            <div id="video-box">
+                <video id="myVideo" src="https://files.catbox.moe/ml4pul.mp4" controls playsinline></video>
+            </div>
+
+            <div class="image-card">
+                <div class="photo-frame"><img src="https://files.catbox.moe/ipl78o.jpg"></div>
+                <div class="image-caption">يا اغلى من سكن الروح 🥹♥️</div>
+            </div>
+
+            <div class="image-card">
+                <div class="photo-frame"><img src="https://files.catbox.moe/by2wh0.jpg"></div>
+                <div class="image-caption">ضحكتك هي يلي بتنور حياتي ♥️💋</div>
+            </div>
+
+            <div class="final-message">
+يا احلى واجمل شي بهل الدنيا🥹❤️‍🩹
+من أول يوم شفتك فيه وأنا حبيتك من كل قلبي 💋🫂
+ كل عيد حب واحنا سوا ... كل
+لحظة بقضيها معك بتبقى ذكرى محفورة في قلبي💞 وما رح انساها أبداً💗
+بعرف انو الكلام مهما كان ما رح يوصف حبي الك🫂💞
+ بحبك♥️
+تعي نكمل مع بعض ونعيش كل لحظة سوا💕🤭
+            </div>
+
+            <div style="font-size: 3rem; padding-bottom: 50px;">🎀💗</div>
+        </div>
+    </div>
+
+    <script>
+        function checkPass() {
+            if(document.getElementById('passInput').value === "17102025") {
+                document.getElementById('lock-screen').style.display = 'none';
+                document.getElementById('main-content').style.display = 'block';
+                
+                // تشغيل الأغنية فور الدخول
+                const audio = document.getElementById('main-audio');
+                audio.play().catch(e => console.log("الصوت محجوب حتى التفاعل"));
+                
+                setupScrollReveal();
+            } else {
+                alert("الباسورد غلط يا هديل 😉");
+            }
+        }
+
+        function setupScrollReveal() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        if(entry.target.tagName === 'VIDEO') {
+                            // لما يوصل للفيديو: وقف الأغنية وشغل الفيديو
+                            document.getElementById('main-audio').pause();
+                            entry.target.play().catch(() => {});
+                        }
+                    } else {
+                        if(entry.target.tagName === 'VIDEO') {
+                            // لما يبعد عن الفيديو: وقف الفيديو وشغل الأغنية تاني
+                            entry.target.pause();
+                            document.getElementById('main-audio').play().catch(() => {});
+                        }
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            document.querySelectorAll('.image-card').forEach(card => observer.observe(card));
+            observer.observe(document.getElementById('myVideo'));
+        }
+
+        function initDecorations() {
+            const elements = ['✨', '💖', '⭐', '🌸', '❤️'];
+            setInterval(() => {
+                const el = document.createElement('div');
+                el.className = 'falling-elements';
+                el.innerHTML = elements[Math.floor(Math.random() * elements.length)];
+                el.style.left = Math.random() * 100 + 'vw';
+                el.style.fontSize = Math.random() * 20 + 10 + 'px';
+                el.style.animationDuration = Math.random() * 3 + 3 + 's';
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 5000);
+            }, 350);
+        }
+    </script>
+</body>
+</html>
